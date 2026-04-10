@@ -1,2 +1,3 @@
 # learning-log
-My journey learning programming and building foundational skills.
+This repository documents my journey learning programming and computer science fundamentals.
+I am currently building foundational skills and will be adding projects over time.
